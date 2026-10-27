@@ -1,0 +1,1386 @@
+# mcux_blobs.yml. DO NOT hand-edit sha256 values directly.
+# Bulk-regenerate a filtered slice with gen_mcux_blobs.py; for a single
+# new/changed blob use `west blobs update <file>` (see -h for both).
+# fetcher: git   revision: main
+# entries: 138
+blobs:
+  - path: devices/LPC/LPC51U68/LPC51U68/arm/LPC51U68_256.FLM
+    sha256: 2b17cbcd26f2c3edd01688ff6c60344f6eef9c4c6d097fd6237934eec6d4d3c3
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC51U68/LPC51U68/arm/LPC51U68_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC51U68_256.FLM
+  - path: devices/LPC/LPC51U68/LPC51U68/arm/keil_lib_fro_calib.lib
+    sha256: 5c4fdeee6a267747ccd301d2d2c5e15a8d3aa4fbfeb99225ca6994b8372673cf
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC51U68/LPC51U68/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC51U68/LPC51U68/gcc/libfro_calib.a
+    sha256: 767a9164e3ae272f2b9c76812b61d6850803e48ca5e6c7fa0cbdae4942353bab
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC51U68/LPC51U68/gcc/libfro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib.a
+  - path: devices/LPC/LPC51U68/LPC51U68/iar/iar_lib_fro_calib.a
+    sha256: 24c74862c0fdbcada5cdd6a5c1e53c5d820ca196e2eb0099342a55382262c064
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC51U68/LPC51U68/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC54000/LPC54005/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54005/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54005/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54005/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54005/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54005/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54005/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54005/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54016/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54016/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54016/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54016/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54016/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54016/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54016/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54016/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54018/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54018/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54018/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54018/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54018M/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018M/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54018M/arm/LPC540xx_W25Q32JVWJX.FLM
+    sha256: e8631f2815d1284be8622b1d89830ae956d05b5a91fe468924c4d40a7b6bc08b
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54018M/arm/LPC540xx_W25Q32JVWJX.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q32JVWJX.FLM
+  - path: devices/LPC/LPC54000/LPC54605/arm/LPC5460x_256.FLM
+    sha256: 2b6690081ec58a9469dd5b4abaff58c5bf8781ccf234c6058e7a78fab1f146ff
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54605/arm/LPC5460x_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_256.FLM
+  - path: devices/LPC/LPC54000/LPC54605/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54605/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54605/arm/LPC5460x_MT25QL128.FLM
+    sha256: fd9ec7fb474e126fa1343339ca09b3b07d927e1ca20538bdab262ec553264dfd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54605/arm/LPC5460x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54605/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54605/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54606/arm/LPC5460x_256.FLM
+    sha256: 2b6690081ec58a9469dd5b4abaff58c5bf8781ccf234c6058e7a78fab1f146ff
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54606/arm/LPC5460x_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_256.FLM
+  - path: devices/LPC/LPC54000/LPC54606/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54606/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54606/arm/LPC5460x_MT25QL128.FLM
+    sha256: fd9ec7fb474e126fa1343339ca09b3b07d927e1ca20538bdab262ec553264dfd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54606/arm/LPC5460x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54606/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54606/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54607/arm/LPC5460x_256.FLM
+    sha256: 2b6690081ec58a9469dd5b4abaff58c5bf8781ccf234c6058e7a78fab1f146ff
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54607/arm/LPC5460x_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_256.FLM
+  - path: devices/LPC/LPC54000/LPC54607/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54607/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54607/arm/LPC5460x_MT25QL128.FLM
+    sha256: fd9ec7fb474e126fa1343339ca09b3b07d927e1ca20538bdab262ec553264dfd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54607/arm/LPC5460x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54607/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54607/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54608/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54608/arm/LPC5460x_MT25QL128.FLM
+    sha256: fd9ec7fb474e126fa1343339ca09b3b07d927e1ca20538bdab262ec553264dfd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/arm/LPC5460x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54608/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54608/gcc/libfro_calib_hardabi.a
+    sha256: 2428b38b2bbe3f261f901ac1d4b96ba65737dd191d08040c74428f0fd35ba020
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC54000/LPC54608/gcc/libfro_calib_softabi.a
+    sha256: 2648a3554fc2156c800c594643436668c7048987f359e61090e89551649a6297
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC54000/LPC54608/iar/iar_lib_fro_calib.a
+    sha256: 7aeed64927f0a6ab3b173d2cd4a199ca3f539df7459b3e1de09c35559a527642
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54608/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC54000/LPC54616/arm/LPC5460x_256.FLM
+    sha256: 2b6690081ec58a9469dd5b4abaff58c5bf8781ccf234c6058e7a78fab1f146ff
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54616/arm/LPC5460x_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_256.FLM
+  - path: devices/LPC/LPC54000/LPC54616/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54616/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54616/arm/LPC5461x_MT25QL128.FLM
+    sha256: 2fa1f781a8c84680f3a0b428d5aad19694c0f151c5229bf602bf09d3717f8667
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54616/arm/LPC5461x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5461x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54616/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54616/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54618/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54618/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54618/arm/LPC5461x_MT25QL128.FLM
+    sha256: 2fa1f781a8c84680f3a0b428d5aad19694c0f151c5229bf602bf09d3717f8667
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54618/arm/LPC5461x_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5461x_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54618/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54618/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54628/arm/LPC5460x_512.FLM
+    sha256: fdf90bb40223bfc34cdeb6b94fe799e80745766a025ec6bd724ce3667feb2f7e
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/arm/LPC5460x_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5460x_512.FLM
+  - path: devices/LPC/LPC54000/LPC54628/arm/LPC5462x_W25Q128JVFM.FLM
+    sha256: a84637e852e772db83bb7b2f5f4694b6adc4f1a3d3853d1c18070a0e13f0cd3d
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/arm/LPC5462x_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC5462x_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54628/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54628/gcc/libfro_calib_hardabi.a
+    sha256: 2428b38b2bbe3f261f901ac1d4b96ba65737dd191d08040c74428f0fd35ba020
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC54000/LPC54628/gcc/libfro_calib_softabi.a
+    sha256: 2648a3554fc2156c800c594643436668c7048987f359e61090e89551649a6297
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC54000/LPC54628/iar/iar_lib_fro_calib.a
+    sha256: 7aeed64927f0a6ab3b173d2cd4a199ca3f539df7459b3e1de09c35559a527642
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54628/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC54000/LPC54S005/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S005/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54S005/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S005/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54S005/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S005/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54S005/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S005/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54S016/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S016/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54S016/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S016/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54S016/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S016/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54S016/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S016/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54S018/arm/LPC540xx_MT25QL128.FLM
+    sha256: 6ffeabf71ddf1c7aa8ca3d9d1d6ed7a7a71818c3000c0a2edc785f2857e98127
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/arm/LPC540xx_MT25QL128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MT25QL128.FLM
+  - path: devices/LPC/LPC54000/LPC54S018/arm/LPC540xx_MX25L12835FM2I.FLM
+    sha256: 6e44a3a95b2583651b858e5589de86232d6338dc210ed980b9ffb1ce6d5ce2b9
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/arm/LPC540xx_MX25L12835FM2I.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_MX25L12835FM2I.FLM
+  - path: devices/LPC/LPC54000/LPC54S018/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54S018/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54S018/gcc/libfro_calib_hardabi.a
+    sha256: 2428b38b2bbe3f261f901ac1d4b96ba65737dd191d08040c74428f0fd35ba020
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC54000/LPC54S018/gcc/libfro_calib_softabi.a
+    sha256: 2648a3554fc2156c800c594643436668c7048987f359e61090e89551649a6297
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC54000/LPC54S018/iar/iar_lib_fro_calib.a
+    sha256: 7aeed64927f0a6ab3b173d2cd4a199ca3f539df7459b3e1de09c35559a527642
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC54000/LPC54S018M/arm/LPC540xx_W25Q128JVFM.FLM
+    sha256: 4ca70c13c5c247f1c917e9d04b9f7332aefd85faa9c3c8b6dfea557ac8827e03
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/arm/LPC540xx_W25Q128JVFM.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q128JVFM.FLM
+  - path: devices/LPC/LPC54000/LPC54S018M/arm/LPC540xx_W25Q32JVWJX.FLM
+    sha256: e8631f2815d1284be8622b1d89830ae956d05b5a91fe468924c4d40a7b6bc08b
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/arm/LPC540xx_W25Q32JVWJX.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC540xx_W25Q32JVWJX.FLM
+  - path: devices/LPC/LPC54000/LPC54S018M/arm/keil_lib_fro_calib.lib
+    sha256: 46aee0c16bbf2f34eb62e924d8a26992a942af23a92184aec8e9dc8bd2ee258c
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC54000/LPC54S018M/gcc/libfro_calib_hardabi.a
+    sha256: 2428b38b2bbe3f261f901ac1d4b96ba65737dd191d08040c74428f0fd35ba020
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC54000/LPC54S018M/gcc/libfro_calib_softabi.a
+    sha256: 2648a3554fc2156c800c594643436668c7048987f359e61090e89551649a6297
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC54000/LPC54S018M/iar/iar_lib_fro_calib.a
+    sha256: 7aeed64927f0a6ab3b173d2cd4a199ca3f539df7459b3e1de09c35559a527642
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC54000/LPC54S018M/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC5500/LPC5502/arm/LPC550XX_64.FLM
+    sha256: 1fb211fbdbd36ded477676dffcb9ca24b2e37a701b85e33d7338e591b5880ffd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5502/arm/LPC550XX_64.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_64.FLM
+  - path: devices/LPC/LPC5500/LPC5504/arm/LPC550XX_128.FLM
+    sha256: 1841d69800d42399df001bf3bc2738e929be82faf7c85e7b519e482eeda73332
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5504/arm/LPC550XX_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_128.FLM
+  - path: devices/LPC/LPC5500/LPC5506/arm/LPC550XX_256.FLM
+    sha256: 70f9c9b0fc395d18cdb86c7e1a7e313fdf5db2276b73de5a48d904c9b8c02efb
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5506/arm/LPC550XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC5512/arm/LPC551XX_64.FLM
+    sha256: 1fd8f3a26f5053eef6d3c5cacbc2b71dabcebf9227b553b703b4dbd4f4c117c5
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5512/arm/LPC551XX_64.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_64.FLM
+  - path: devices/LPC/LPC5500/LPC5512/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5512/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5514/arm/LPC551XX_128.FLM
+    sha256: 5e4ca49fd45853f4048f705f24c815d45477034641428c57c2900928bf8a2937
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5514/arm/LPC551XX_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_128.FLM
+  - path: devices/LPC/LPC5500/LPC5514/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5514/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5516/arm/LPC551XX_256.FLM
+    sha256: 052775f980afaa90c8e1716e4c9c0f7f9fac57ffa1baf9f83614dbf2d51cf37f
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5516/arm/LPC551XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC5516/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5516/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5526/arm/LPC55XX_256.FLM
+    sha256: b42be2824b17f7306dd7267864760fca47181700161271e1219c4b8213923c55
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5526/arm/LPC55XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC5526/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5526/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5528/arm/LPC55XX_512.FLM
+    sha256: 5a8789eede4e3bc170b32fb6ddf0c48739a971a2e8547429032f042cd1481988
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5528/arm/LPC55XX_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_512.FLM
+  - path: devices/LPC/LPC5500/LPC5528/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5528/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5534/arm/LPC553XX_128.FLM
+    sha256: 708f72f77563c84cd5307b11e64c94007f5322b571bb69a75ba6a444c04e30ff
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5534/arm/LPC553XX_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_128.FLM
+  - path: devices/LPC/LPC5500/LPC5534/arm/LPC553XX_FLEXSPI.FLM
+    sha256: c20e058795bba93c926c100a72e9ead15fa012eb361e14bb59a092a45e5f9b99
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5534/arm/LPC553XX_FLEXSPI.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_FLEXSPI.FLM
+  - path: devices/LPC/LPC5500/LPC5534/arm/keil_lib_fro_calib.lib
+    sha256: 8e2783213afab1b3a410390418561c920f7071247084caad607c4015c2ac4736
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5534/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC5536/arm/LPC553XX_256.FLM
+    sha256: dbe707b1b6247fb425163c357f56106c7c07162d5766d4ab9bb7e926a1998d44
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5536/arm/LPC553XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC5536/arm/LPC553XX_FLEXSPI.FLM
+    sha256: c20e058795bba93c926c100a72e9ead15fa012eb361e14bb59a092a45e5f9b99
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5536/arm/LPC553XX_FLEXSPI.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_FLEXSPI.FLM
+  - path: devices/LPC/LPC5500/LPC5536/arm/keil_lib_fro_calib.lib
+    sha256: 8e2783213afab1b3a410390418561c920f7071247084caad607c4015c2ac4736
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC5536/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S04/arm/LPC550XX_128.FLM
+    sha256: 1841d69800d42399df001bf3bc2738e929be82faf7c85e7b519e482eeda73332
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S04/arm/LPC550XX_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_128.FLM
+  - path: devices/LPC/LPC5500/LPC55S04/arm/LPC550XX_S_128.FLM
+    sha256: 39916d42c640b03822a8af9819c049800967b88c7607712f5839f06d75f76844
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S04/arm/LPC550XX_S_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_S_128.FLM
+  - path: devices/LPC/LPC5500/LPC55S06/arm/LPC550XX_256.FLM
+    sha256: 70f9c9b0fc395d18cdb86c7e1a7e313fdf5db2276b73de5a48d904c9b8c02efb
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S06/arm/LPC550XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S06/arm/LPC550XX_S_256.FLM
+    sha256: 773290341bcc9933c5c15ed42d67eaf3d6083f29bbb0186e53cd7b9f7d15c837
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S06/arm/LPC550XX_S_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC550XX_S_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S14/arm/LPC551XX_128.FLM
+    sha256: 5e4ca49fd45853f4048f705f24c815d45477034641428c57c2900928bf8a2937
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S14/arm/LPC551XX_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_128.FLM
+  - path: devices/LPC/LPC5500/LPC55S14/arm/LPC551XX_S_128.FLM
+    sha256: 343195a076a381125ba2ff3fdb28be182e4a5999a99bacedd2f466764fecd22a
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S14/arm/LPC551XX_S_128.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_S_128.FLM
+  - path: devices/LPC/LPC5500/LPC55S14/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S14/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S16/arm/LPC551XX_256.FLM
+    sha256: 052775f980afaa90c8e1716e4c9c0f7f9fac57ffa1baf9f83614dbf2d51cf37f
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/arm/LPC551XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S16/arm/LPC551XX_S_256.FLM
+    sha256: e71d37cd168a825f7f459cd3ea7d2b07c52c6e0af1d804ebfb25d4d131367d7b
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/arm/LPC551XX_S_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC551XX_S_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S16/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S16/gcc/libfro_calib_hardabi.a
+    sha256: 32fa20fb5f58bdde8dfc54e060573248b795517c180a77046eed5fc1a2237fd6
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC5500/LPC55S16/gcc/libfro_calib_softabi.a
+    sha256: 1ea5e7e3f8737d228c39d2b1fd3407f8a7a3ce5c730cfe7605b1d7d4d71fd525
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC5500/LPC55S16/iar/iar_lib_fro_calib.a
+    sha256: 4ec138b722b312cc941aa6279176f8e4fa5a6271f2bad92321a73e7c0f38d6ad
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S16/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC5500/LPC55S26/arm/LPC55XX_256.FLM
+    sha256: b42be2824b17f7306dd7267864760fca47181700161271e1219c4b8213923c55
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S26/arm/LPC55XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S26/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S26/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S28/arm/LPC55XX_512.FLM
+    sha256: 5a8789eede4e3bc170b32fb6ddf0c48739a971a2e8547429032f042cd1481988
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S28/arm/LPC55XX_512.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_512.FLM
+  - path: devices/LPC/LPC5500/LPC55S28/arm/keil_lib_fro_calib.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S28/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S36/arm/LPC553XX_256.FLM
+    sha256: dbe707b1b6247fb425163c357f56106c7c07162d5766d4ab9bb7e926a1998d44
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/arm/LPC553XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S36/arm/LPC553XX_FLEXSPI.FLM
+    sha256: c20e058795bba93c926c100a72e9ead15fa012eb361e14bb59a092a45e5f9b99
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/arm/LPC553XX_FLEXSPI.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_FLEXSPI.FLM
+  - path: devices/LPC/LPC5500/LPC55S36/arm/LPC553XX_FLEXSPI_S.FLM
+    sha256: 4d1a6d355c428d405f71e5892af4e7829f160db7bdf158bd5d868d1e7285a4a6
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/arm/LPC553XX_FLEXSPI_S.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_FLEXSPI_S.FLM
+  - path: devices/LPC/LPC5500/LPC55S36/arm/LPC553XX_S_256.FLM
+    sha256: 83e44f400808c01ec4c78c1f2ed728433b24e02ceb0f364b0ba745ee3835acfd
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/arm/LPC553XX_S_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC553XX_S_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S36/arm/keil_lib_fro_calib.lib
+    sha256: 8e2783213afab1b3a410390418561c920f7071247084caad607c4015c2ac4736
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/arm/keil_lib_fro_calib.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib.lib
+  - path: devices/LPC/LPC5500/LPC55S36/gcc/libfro_calib_hardabi.a
+    sha256: 8330fc9fbe2c5db48dffc0266d648c094177f9e79e52a80d87181db89d5bc48f
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC5500/LPC55S36/gcc/libfro_calib_soft.a
+    sha256: 09f83300392b9afa1ee81bf063bb4241a28f29515d285007d5b20feac580511e
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/gcc/libfro_calib_soft.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_soft.a
+  - path: devices/LPC/LPC5500/LPC55S36/gcc/libfro_calib_softabi.a
+    sha256: 966f1dbacfd7717af7215d53daa795164915c5eb8fbad3598aa29b08f9bb1565
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC5500/LPC55S36/iar/iar_lib_fro_calib.a
+    sha256: 60e6d858f9c1d6aa5c9cdc013cb4d6d935fe346c3349e158ddc338b3d2cc6c53
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S36/iar/iar_lib_fro_calib.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib.a
+  - path: devices/LPC/LPC5500/LPC55S66/arm/LPC55XX_256.FLM
+    sha256: b42be2824b17f7306dd7267864760fca47181700161271e1219c4b8213923c55
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S66/arm/LPC55XX_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S66/arm/LPC55XX_S_256.FLM
+    sha256: c460c3fa26d55320413673e0b6d7ec8542d02bb780bdb58439bdda6368a668fa
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S66/arm/LPC55XX_S_256.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_S_256.FLM
+  - path: devices/LPC/LPC5500/LPC55S66/arm/keil_lib_fro_calib_cm33_core0.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S66/arm/keil_lib_fro_calib_cm33_core0.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib_cm33_core0.lib
+  - path: devices/LPC/LPC5500/LPC55S66/arm/keil_lib_fro_calib_cm33_core1.lib
+    sha256: c09c7cdf467130b492f48467b886bc012f9ee8c2efc257458fa89ba4a6c1acc1
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S66/arm/keil_lib_fro_calib_cm33_core1.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib_cm33_core1.lib
+  - path: devices/LPC/LPC5500/LPC55S69/arm/LPC55XX_640.FLM
+    sha256: b6a5f8025415becf490ae498cac76a7d67a572b2cc3ad5fb382e6254cc83ccba
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/arm/LPC55XX_640.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_640.FLM
+  - path: devices/LPC/LPC5500/LPC55S69/arm/LPC55XX_S_640.FLM
+    sha256: 4000df17707dbd40548ceb81c02c8b7674b67762572d9d7736aac6ec05760a4d
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/arm/LPC55XX_S_640.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC55XX_S_640.FLM
+  - path: devices/LPC/LPC5500/LPC55S69/arm/keil_lib_fro_calib_cm33_core0.lib
+    sha256: 8e96563a52c8ffb1283a660a1aab258f92cff3b52a9a025ade7e397241617bba
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/arm/keil_lib_fro_calib_cm33_core0.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib_cm33_core0.lib
+  - path: devices/LPC/LPC5500/LPC55S69/arm/keil_lib_fro_calib_cm33_core1.lib
+    sha256: c09c7cdf467130b492f48467b886bc012f9ee8c2efc257458fa89ba4a6c1acc1
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/arm/keil_lib_fro_calib_cm33_core1.lib
+    revision: main
+    description: mcux-devices-lpc prebuilt keil_lib_fro_calib_cm33_core1.lib
+  - path: devices/LPC/LPC5500/LPC55S69/gcc/libfro_calib_hardabi.a
+    sha256: 32fa20fb5f58bdde8dfc54e060573248b795517c180a77046eed5fc1a2237fd6
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/gcc/libfro_calib_hardabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_hardabi.a
+  - path: devices/LPC/LPC5500/LPC55S69/gcc/libfro_calib_soft.a
+    sha256: 7b9dd6cef2512e968ece4210dea460d66809c856b2205a2a02e3f855a83c41e2
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/gcc/libfro_calib_soft.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_soft.a
+  - path: devices/LPC/LPC5500/LPC55S69/gcc/libfro_calib_softabi.a
+    sha256: 1ea5e7e3f8737d228c39d2b1fd3407f8a7a3ce5c730cfe7605b1d7d4d71fd525
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/gcc/libfro_calib_softabi.a
+    revision: main
+    description: mcux-devices-lpc prebuilt libfro_calib_softabi.a
+  - path: devices/LPC/LPC5500/LPC55S69/iar/iar_lib_fro_calib_cm33_core0.a
+    sha256: 4ec138b722b312cc941aa6279176f8e4fa5a6271f2bad92321a73e7c0f38d6ad
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/iar/iar_lib_fro_calib_cm33_core0.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib_cm33_core0.a
+  - path: devices/LPC/LPC5500/LPC55S69/iar/iar_lib_fro_calib_cm33_core1.a
+    sha256: 9af6bce727a2c166e761963204c6346c3998f061eb29e342383a9731cad8b27a
+    type: lib
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC5500/LPC55S69/iar/iar_lib_fro_calib_cm33_core1.a
+    revision: main
+    description: mcux-devices-lpc prebuilt iar_lib_fro_calib_cm33_core1.a
+  - path: devices/LPC/LPC800/LPC802/arm/LPC80x_16.FLM
+    sha256: 9f098a4ca02ced6580dfc710ec09d61f7ff6acf3230d1eb4126740535495beaf
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC802/arm/LPC80x_16.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC80x_16.FLM
+  - path: devices/LPC/LPC800/LPC804/arm/LPC80x_32.FLM
+    sha256: d57f586bafe34e3657d9bc7c98c5b741907facf4d5038178cc2b4fcf51c156cf
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC804/arm/LPC80x_32.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC80x_32.FLM
+  - path: devices/LPC/LPC800/LPC822/arm/LPC8xx_16.FLM
+    sha256: f78be5182bdad08ec8f7eb48645718efd7caff4f8260fe7a75859096ee137e59
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC822/arm/LPC8xx_16.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC8xx_16.FLM
+  - path: devices/LPC/LPC800/LPC824/arm/LPC8xx_32.FLM
+    sha256: 7d191eb02c369a84f690e7253db298367e436c9b70c6fb2bbaa82bc1c853015c
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC824/arm/LPC8xx_32.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC8xx_32.FLM
+  - path: devices/LPC/LPC800/LPC832/arm/LPC8xx_16.FLM
+    sha256: f78be5182bdad08ec8f7eb48645718efd7caff4f8260fe7a75859096ee137e59
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC832/arm/LPC8xx_16.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC8xx_16.FLM
+  - path: devices/LPC/LPC800/LPC834/arm/LPC8xx_32.FLM
+    sha256: 7d191eb02c369a84f690e7253db298367e436c9b70c6fb2bbaa82bc1c853015c
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC834/arm/LPC8xx_32.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC8xx_32.FLM
+  - path: devices/LPC/LPC800/LPC844/arm/LPC84x_64.FLM
+    sha256: 7456044e6eab538adb83363713d1bf756d11efc6acce4f93e184587a8b8b97bc
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC844/arm/LPC84x_64.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC84x_64.FLM
+  - path: devices/LPC/LPC800/LPC845/arm/LPC84x_64.FLM
+    sha256: 7456044e6eab538adb83363713d1bf756d11efc6acce4f93e184587a8b8b97bc
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC845/arm/LPC84x_64.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC84x_64.FLM
+  - path: devices/LPC/LPC800/LPC864/arm/LPC860_32.FLM
+    sha256: fda81eb39de41a1697df92fb5d4541bd79634b0912a59c990c5ee39c212a9178
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC864/arm/LPC860_32.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC860_32.FLM
+  - path: devices/LPC/LPC800/LPC865/arm/LPC860_64.FLM
+    sha256: c36a0065d65b1ad9edc77772c93976e2316f7e4c283cafa73ef4c82cac6885f5
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: LPC800/LPC865/arm/LPC860_64.FLM
+    revision: main
+    description: mcux-devices-lpc prebuilt LPC860_64.FLM
